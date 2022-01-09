@@ -12,7 +12,7 @@
    - **Copy the credentials**
      - **Access key ID**
      - **Secret access key**
- - **Create ~/.aws/credentials file **
+ - **Create ~/.aws/credentials file**
    - Put the credentials you copied in the previous step here in this format:
 ```
 [default]
