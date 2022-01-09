@@ -1,6 +1,5 @@
-## Prerequisites
 ### Create a new IAM User
- - **Create IAM user with AmazonS3ReadOnly policy attached**
+ - **Create IAM user with AmazonS3ReadOnly policy attached**, if you don't have one already.
    - Go to IAM (https://console.aws.amazon.com/iam/home)
    - Click "Users" on the left hand side menu
    - Click "Add user"
@@ -20,9 +19,3 @@
 aws_access_key_id = <your access key ID goes here>
 aws_secret_access_key = <your secret_access_key goes here>
 ```
-### Use existing configured IAM User
- - **use your existing credentials or profile** if you have a file `~/.aws/credentials` like this:
-```
-[default]
-aws_access_key_id = <your access key ID goes here>
-aws_secret_access_key = <your secret_access_key goes here>
